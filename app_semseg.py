@@ -274,4 +274,7 @@ with gr.Blocks(title="Semantic Segmentation (Image + Video)") as demo:
     with gr.Accordion("ℹ️ ข้อมูลระบบ", open=False):
         gr.Markdown(f"- **Device**: `{DEVICE}`\n- **Classes (from ckpt)**: `{NUM_CLASSES}`")
 
-demo.launch()
+if __name__ == "__main__":
+    demo.launch(share=True, debug=True)
+
+
